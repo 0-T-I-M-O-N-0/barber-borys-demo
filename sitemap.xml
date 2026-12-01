@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Adres podglądu GitHub Pages; demo ma noindex. Nie zgłaszaj mapy do indeksowania. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://0-t-i-m-o-n-0.github.io/barber-borys-demo/</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://0-t-i-m-o-n-0.github.io/barber-borys-demo/strzyzenie-meskie-srem.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://0-t-i-m-o-n-0.github.io/barber-borys-demo/strzyzenie-brody-srem.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://0-t-i-m-o-n-0.github.io/barber-borys-demo/polityka-prywatnosci.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+</urlset>

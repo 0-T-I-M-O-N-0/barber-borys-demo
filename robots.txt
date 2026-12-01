@@ -1,0 +1,4 @@
+# WERSJA DEMO – blokada indeksowania do czasu akceptacji klienta.
+# Przy publikacji zamień na treść z pliku robots.production.txt
+User-agent: *
+Disallow: /

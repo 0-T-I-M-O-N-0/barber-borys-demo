@@ -1,0 +1,10 @@
+{
+  "name": "Barber Shop Borys Tomaszewski",
+  "short_name": "Barber Borys",
+  "lang": "pl",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#1b1c1e",
+  "theme_color": "#1b1c1e",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
